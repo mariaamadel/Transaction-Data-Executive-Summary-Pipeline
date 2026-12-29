@@ -1,0 +1,10 @@
+Subject: Re: Apex Financial Summary Pipeline Rewrite
+
+Hi Dr. Amina,
+
+Attached are the notebook and the exported output/executive_summary.csv for the quarterly review, ready for the 9am meeting. The pipeline never visits a row: the high value flag comes from a single np.where on the whole amount column, the scaling is one multiplication applied to the column, and the regional summary is one groupby with agg, so every record is processed inside compiled NumPy code rather than by a Python loop, which removes both the per-record interpreter cost and the memory growth that was crashing the legacy script.
+
+Best regards,
+
+Mariam Adel
+Nexus Analytics Group
