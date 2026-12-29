@@ -1,5 +1,5 @@
-# nexus-project
+# Nexus Executive Summary Pipeline
 
-Nexus project: executive summary report pipeline.
+Vectorised data pipeline that turns raw transaction records into an executive summary without Python loops.
 
 sprints.ai item 16859.
